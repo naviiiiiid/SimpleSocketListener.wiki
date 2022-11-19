@@ -1,10 +1,7 @@
-## ## ## ## # simple socket (plain , encrypted) 
+#  simple socket (plain , encrypted) 
 
-## ## ## ## # format message 
+** format message **
 
-## ## ## ## # 4 bit  = herader (message lenght)
-## ## ## ## # message body 
-
-## ## ## ## # for example :
-
-## ## ## ## # 00011 
+ **4 bit  = herader (message lenght)**
+ **message body**
+ **for example : 00011**
